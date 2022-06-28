@@ -1,1 +1,1 @@
-> Soon to be edited
+The uxtron bot is a multi-purpose bot that can solve all of your discord server needs. It has many features including moderation features, giveaway features, fun features, and a lot more! You can invite the Uxtron bot here: **https://bit.ly/3wJssgJ** 
