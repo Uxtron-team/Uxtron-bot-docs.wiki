@@ -1,7 +1,7 @@
 # /bal
 
 ## Category
-`Fun`
+`Economy`
 
 ## Description
 Use this command to view your balance, or another user's balance in UxBits.
