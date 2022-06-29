@@ -1,1 +1,1 @@
-Uxtron bot. The future of discord bots
+**Uxtron. The future of discord bots.**<br/> _Bot invite: https://bit.ly/3wJssgJ | Support server: https://discord.gg/EuzUKcNuKD_
