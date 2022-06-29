@@ -10,7 +10,7 @@ Read the latest announcements posted by the Uxtron bot developers!
 `(None)`
 
 ## Troubleshooting
-ERROR: No response / Responds with an error code.  
+**ERROR: No response / Responds with an error code.**   
 SOLUTION: As this command is still in development, we are actively trying to fix bugs, so please contact staff and, if given, provide the error code.
 
 *For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket*
