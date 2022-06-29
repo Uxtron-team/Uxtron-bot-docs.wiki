@@ -1,5 +1,8 @@
 # /ban
 
+## Category
+`Moderation`
+
 ## Description
 The `/ban` command is for banning users/bots from a discord server.
 
