@@ -13,6 +13,6 @@ This command will randomly choose either heads or tails.
 Replies with either heads or tails
 
 ## Troubleshooting
-(There are no currently known errors with this command.)
+(No currently known errors with this command.)
 
 *For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket*
