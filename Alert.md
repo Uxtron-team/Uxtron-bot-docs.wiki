@@ -10,7 +10,7 @@ Read the latest announcements posted by the Uxtron bot developers!
 `(None)`
 
 ## Reply
-`Latest announcement posted by the Uxtron bot developers`
+Latest announcement posted by the Uxtron bot developers
 
 ## Troubleshooting
 **ERROR: No response / Responds with an error code.**   
