@@ -15,6 +15,9 @@ The `/mute` command is used to mute a user in a discord server. The duration tha
 ## Permissions required
 `MANAGE_MESSAGES`
 
+## Reply
+Mutes the user specified in the `user` argument for a duration specified in the `time` argument.
+
 ## Troubleshooting
 **ERROR: The `/mute` command doesn't mute the user**<br/>
 FIX #1: Make sure that the user you are trying to mute does not have equal or higher permissions than you.<br/> 
