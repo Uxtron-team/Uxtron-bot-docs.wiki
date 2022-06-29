@@ -11,10 +11,10 @@ The `/ban` command is for banning users/bots from a discord server.
 `BAN_USERS`
 
 ## Troubleshooting
-ERROR: "I cannot ban that user" (or related message)
+ERROR: "I cannot ban that user" (or related message)   
 SOLUTION: The user has a role higher than you in the role hierarchy, and thus cannot be banned by you
 
-ERROR: "Unable to get that user's information" (or related message)
+ERROR: "Unable to get that user's information" (or related message)   
 SOLUTION: The user may not exist in the server, perhaps he was already banned in the meantime
 
 *For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket*
