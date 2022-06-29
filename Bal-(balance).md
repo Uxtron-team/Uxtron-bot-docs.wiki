@@ -7,6 +7,9 @@ Use this command to view your balance, or another user's balance in UxBits.
 `/bal`   
 `/bal [user]` *Still in development*
 
+## Command arguments
+`user` The user you want to view the Uxbit balance of <-- **OPTIONAL ARGUMENT**
+
 ## Permissions required
 `(none)`
 
