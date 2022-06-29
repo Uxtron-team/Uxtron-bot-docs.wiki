@@ -1,9 +1,19 @@
 # Global ban list
-The global ban list is a list of users/bots who scam, hack or violate discord's TOS. If the Uxtron bot finds a user or bot that is in your server and is in the global ban list, it will notify the server admins and they will be able to decide on the course of action.
+The Uxtron Global Ban list (UGBL) is a list of users who are actively violating Discord TOS, or users who are deemed high risk to server owners. These users will be automatically banned from all servers who take part in the Uxtron Global Ban Network
 
 ## How to set up the global ban list
-> In development
+Head over to your server dashboard, and enable "Take part in the Uxtron Global Ban Network"  
+Changes may take up to 5 minutes to apply.
 
 ## Troubleshooting
-If the global ban list does not work, here are some pointers on how to fix the errors.<br/> <br/> **ERROR: The global ban list does not notify me when someone on the global ban list is in my server.**<br/> FIX: Make sure that the global ban list feature is enabled in your server (`In development`)<br/> <br/> **ERROR: The global ban list feature replies with an error when trying to ban a user**<br/> FIX: Make sure the Uxtron bot's role is higher than the user it is trying to ban. If that still doesn't fix the issue, check the bot's permissions. Does it have enough permissions to ban users? If you have tried the above and it still doesn't work, please contact support in our discord server
+The Uxtron bot only checks for users who are in the Uxtron Global Ban List when a user sends a message, so if a user who's supposed to be banned isn't banned, you may want to send a message in the server.
 
+## Reporting a user
+Head over to your server dashboard, and in the "Global Ban List" tab, you can specify the ID of the user you want to ban, and specify a reason (with proof) that they should be banned.
+
+## What are some reasons you may be on the ban list?
+1. Users who actively violate the Discord terms of service  
+1. Accounts whose main purpose is to exploit bugs in discord  
+1. Accounts whose main purpose is to give other accounts unfair advantages  
+1. Users who have actively taken part in raids where the main purpose was to harass a server owner   
+1. We reserve the right to add any user to the Global Ban List at any time, without any prior warning or notification
