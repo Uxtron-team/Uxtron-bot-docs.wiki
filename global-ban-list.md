@@ -17,4 +17,4 @@ Head over to your server dashboard, and in the "Global Ban List" tab, you can sp
 1. Accounts whose main purpose is to give other accounts unfair advantages  
 1. Users who have actively taken part in raids where the main purpose was to harass a server owner   
 
-> **PLEASE NOTE THAT We reserve the right to add any user to the Global Ban List at any time, without any prior warning or notification**
+**!!! PLEASE NOTE THAT We reserve the right to add any user to the Global Ban List at any time, without any prior warning or notification !!!**
