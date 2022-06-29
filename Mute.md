@@ -1,5 +1,8 @@
 # /mute
 
+## Category
+`Moderation`
+
 ## Description
 The `/mute` command is used to mute a user in a discord server. The duration that a user is muted and other details can be specified by the moderator that runs the command.
 
