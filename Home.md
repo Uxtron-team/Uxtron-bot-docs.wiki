@@ -1,4 +1,4 @@
-> WARNING: This page is not complete yet <br/> <br/> 
+W**ARNING: This page is not complete yet <br/> <br/> **
 
 Welcome to the Uxtron-bot-docs wiki! This is where you can learn more about the Uxtron bot and how to troubleshoot, etc.
 
