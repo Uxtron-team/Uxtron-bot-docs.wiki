@@ -1,4 +1,4 @@
-**WARNING: This page is not complete yet**  
+**NOTE: This page is not complete yet**  
 
 Welcome to the Uxtron-bot wiki! Here you can find documentation on how to use the commands and features of Uxtron!
 
