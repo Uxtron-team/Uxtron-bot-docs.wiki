@@ -1,5 +1,8 @@
 # /beg
 
+## Category
+`Economy`
+
 ## Description
 This command allows you to 'beg' for Uxbits (the Uxtron currency).
 
