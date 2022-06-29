@@ -1,5 +1,8 @@
 # /alert
 
+## Category
+`Utility`
+
 ## Description
 Read the latest announcements posted by the Uxtron bot developers!
 
