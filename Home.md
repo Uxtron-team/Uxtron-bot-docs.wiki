@@ -9,4 +9,4 @@ Uxtron is a fully featured Discord Bot with many features ranging from an Econom
 To begin, head over to [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ) to add Uxtron to your server, from there, run /activate and follow the prompts, then you can get started using Uxtron!
 
 ### Links included in this page
-> [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Hyperlink text: Invite the bot
+> [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Bot invitation link
