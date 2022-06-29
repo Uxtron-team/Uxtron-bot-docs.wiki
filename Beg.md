@@ -15,4 +15,4 @@ Adds an amount (0 included) of Uxbits into your Uxbit balance
 ## Troubleshooting
 (No currently known errors with this command.)
 
-For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket
+_For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket_
