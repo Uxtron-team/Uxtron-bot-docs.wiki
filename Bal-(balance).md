@@ -1,16 +1,17 @@
 # /bal
 
 ## Description
-This command is used to check a user's Uxbit (The uxtron currency) balance.<br/> 
-**THE `Tax` FEATURE HAS BEEN LAUNCHED BUT IS STILL BEING PERFECTED.**
+Use this command to view your balance, or another user's balance in UxBits.
 
 ## Command usage
-`/bal` or<br/> 
-`/bal [user]` **<-- !!! This feature is still in development !!!**
+`/bal`   
+`/bal [user]` *Still in development*
 
 ## Permissions required
-`@everyone`
+`(none)`
 
 ## Troubleshooting
-**ERROR: The /bal command adds random amounts of Uxbits into my/other user's profiles** <-- !!! THIS IS A CRITICAl ERROR !!!<br/> DIRECT FIX: Contact support
+ERROR: (No currently known errors with this command.)   
+
+*For errors not listed above, please directly contact staff, and if provided applicable, provide the error code in the ticket*
 
