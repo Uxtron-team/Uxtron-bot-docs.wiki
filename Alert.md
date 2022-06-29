@@ -9,6 +9,9 @@ Read the latest announcements posted by the Uxtron bot developers!
 ## Permissions required
 `(None)`
 
+## Reply
+`Latest announcement posted by the Uxtron bot developers`
+
 ## Troubleshooting
 **ERROR: No response / Responds with an error code.**   
 SOLUTION: As this command is still in development, we are actively trying to fix bugs, so please contact staff and, if given, provide the error code.
