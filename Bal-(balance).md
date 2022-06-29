@@ -4,7 +4,7 @@
 Use this command to view your balance, or another user's balance in UxBits.
 
 ## Command usage
-`/bal`   
+`/bal`<br />
 `/bal [user]` *Still in development*
 
 ## Command arguments
