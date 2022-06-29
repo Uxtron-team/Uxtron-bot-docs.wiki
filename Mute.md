@@ -4,8 +4,13 @@
 The `/mute` command is used to mute a user in a discord server. The duration that a user is muted and other details can be specified by the moderator that runs the command.
 
 ## Command usage
-`/mute [user] [time]` or <br/> 
+`/mute [user] [time]`  
 `/mute [user] [time] [reason]`
+
+## Command arguments
+`user` The user who you want to mute  
+`time` How long you want to mute the user for (add the y, mo, w, d, h, m or s suffix to specify time unit)  
+`reason` Why you want to ban the user
 
 ## Permissions required
 `MANAGE_MESSAGES`
