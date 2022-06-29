@@ -1,5 +1,8 @@
 # /flip
 
+## Category
+`Fun`
+
 ## Description
 This command will randomly choose either heads or tails.
 
