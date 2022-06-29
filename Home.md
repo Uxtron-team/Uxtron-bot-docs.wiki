@@ -7,4 +7,6 @@ The Uxtron bot is a discord bot that completely changes your experience on disco
 To start, you will have to invite the Uxtron bot via this link: [Invite the bot](https://bit.ly/3wJssgJ). After you invite it, you can start setting up the bot. First of all, you can activate the features by running `/activate`. After you finish activating the bot, you should be good to go!
 
 ### Links included in this page
-> [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Hyperlink text: Invite the bot
+> [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Hyperlink text: Invite the bot<br/> 
+<br/> 
+> WARNING: This page is not complete yet
