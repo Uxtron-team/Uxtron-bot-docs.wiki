@@ -10,5 +10,3 @@ To start, you will have to invite the Uxtron bot via this link: [Invite the bot]
 
 ### Links included in this page
 > [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Hyperlink text: Invite the bot
-
-![Uxtron bot logo](https://i.imgur.com/kgjc77w.png)
