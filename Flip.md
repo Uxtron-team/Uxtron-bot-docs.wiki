@@ -12,8 +12,8 @@ This command will randomly choose either heads or tails.
 ## Permissions required
 `(none)`
 
-## Reply
-Replies with either heads or tails
+## Result
+Replies with either heads or tails.
 
 ## Troubleshooting
 (No currently known errors with this command.)
