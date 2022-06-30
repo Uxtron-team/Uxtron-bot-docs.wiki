@@ -16,7 +16,7 @@ Use this command to view your balance, or another user's balance in UxBits.
 ## Permissions required
 `(none)`
 
-## Reply
+## Result
 `/bal` --> your Uxbit balance
 `/bal [user]` --> the [user]'s Uxbit balance
 
