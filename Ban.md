@@ -17,8 +17,8 @@ The `/ban` command is for banning users/bots from a discord server.
 ## Permissions required
 `BAN_USERS`
 
-## Reply
-Bans the user specified in the `user` argument
+## Result
+Bans the user specified in the `user` argument.
 
 ## Troubleshooting
 **ERROR: "I cannot ban that user" (or related message)**   
