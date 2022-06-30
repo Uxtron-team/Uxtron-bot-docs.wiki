@@ -12,8 +12,8 @@ Enable, disable and configure commands and features
 ## Permissions required
 `MANAGE_SERVER`
 
-## Reply
-Command/feature configuration options
+## Result
+Replies with command and feature configuration options.
 
 ## Troubleshooting
 **ERROR:** after enabling, disabling or configuring a command, my edits don't get saved (or anything like this)<br />
