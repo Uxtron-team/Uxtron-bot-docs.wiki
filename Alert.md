@@ -12,8 +12,8 @@ Read the latest announcements posted by the Uxtron bot developers!
 ## Permissions required
 `(None)`
 
-## Reply
-Latest announcement posted by the Uxtron bot developers
+## Result
+Replies with the latest announcement posted by the Uxtron bot developers
 
 ## Troubleshooting
 **ERROR: No response / Responds with an error code.**   
