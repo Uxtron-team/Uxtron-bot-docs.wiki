@@ -16,8 +16,8 @@ Give Uxbits to another user
 ## Permissions required
 `(None)`
 
-## Reply
-Gives the amount of Uxbits specified in the `amount` argument 
+## Result
+Gives the amount of Uxbits specified in the `amount` argument to the user specified in the `user` argument
 
 ## Troubleshooting
 (No currently known errors with this command)
