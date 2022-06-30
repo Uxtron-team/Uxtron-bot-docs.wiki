@@ -15,8 +15,8 @@ Deposit Uxbits into your Uxbit balance
 ## Permissions required
 `(None)`
 
-## Reply
-Deposits the amount of Uxbits specified in `amount` into your balance
+## Result
+Deposits the amount of Uxbits specified in `amount` into your balance.
 
 ## Troubleshooting
 (No currently known errors with this command)
