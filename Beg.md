@@ -12,8 +12,8 @@ This command allows you to 'beg' for Uxbits (the Uxtron currency).
 ## Permissions required
 `(none)`
 
-## Reply
-Adds an amount (0 included) of Uxbits into your Uxbit balance 
+## Result
+Adds an amount (0 included) of Uxbits into your Uxbit balance. 
 
 ## Troubleshooting
 (No currently known errors with this command.)
