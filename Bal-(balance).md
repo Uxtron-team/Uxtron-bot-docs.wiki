@@ -17,8 +17,8 @@ Use this command to view your balance, or another user's balance in UxBits.
 `(none)`
 
 ## Result
-`/bal` --> your Uxbit balance
-`/bal [user]` --> the [user]'s Uxbit balance
+`/bal` --> your Uxbit balance.
+`/bal [user]` --> the [user]'s Uxbit balance.
 
 ## Troubleshooting
 (No currently known errors with this command.)   
