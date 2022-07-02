@@ -12,4 +12,5 @@ To begin, head over to [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ) to add U
 
 ### Links included in this page
 > [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Bot invitation link
+
 > [https://github.com/Uxtron-team/Uxtron-bot-docs/tree/main/docs](https://github.com/Uxtron-team/Uxtron-bot-docs/tree/main/docs) - Link to github docs folder
