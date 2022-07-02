@@ -17,8 +17,7 @@ Optional: `user` The user you want see the balance of.
 `(none)`
 
 ## Result
-`/bal` --> your Uxbit balance.
-`/bal [user]` --> the [user]'s Uxbit balance.
+Returns an embed with the specified users balance, if no user is specified, then will return your balance.
 
 ## Troubleshooting
 (No currently known errors with this command.)   
