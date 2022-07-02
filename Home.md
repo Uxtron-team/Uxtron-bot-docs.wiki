@@ -1,6 +1,5 @@
-**NOTE: This page is not complete yet**  
-
-Welcome to the Uxtron-bot wiki! Here you can find documentation on how to use the commands and features of Uxtron! **If you would like to get more detailed explanations, go to the `docs` file in the code section of this repository**
+Welcome to the Uxtron-bot wiki! Here you can find documentation on how to use the commands and features of Uxtron! 
+### If you would like to get more detailed explanations, [click here](https://github.com/Uxtron-team/Uxtron-bot-docs/tree/main/docs)!
 ***
 
 
@@ -13,4 +12,4 @@ To begin, head over to [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ) to add U
 
 ### Links included in this page
 > [https://bit.ly/3wJssgJ](https://bit.ly/3wJssgJ)  - Bot invitation link
-***
+> [https://github.com/Uxtron-team/Uxtron-bot-docs/tree/main/docs](https://github.com/Uxtron-team/Uxtron-bot-docs/tree/main/docs) - Link to github docs folder
