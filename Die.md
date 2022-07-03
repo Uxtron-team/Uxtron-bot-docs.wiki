@@ -1,4 +1,4 @@
-# /beg
+# /die
 
 ## Category
 `Fun`
