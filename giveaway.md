@@ -1,4 +1,4 @@
-# /beg
+# /giveaway
 
 ## Category
 `Moderation`
