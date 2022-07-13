@@ -9,10 +9,13 @@ This command allows you to create giveaways.
 `/giveaway [channel] [prize] [time] [winners]`
 
 ## Arguments
-`channel`</br >
-`prize`</br >
-`time` --> D, H, M, S</br >
-`winners` --> [integer]W</br >
+`channel`
+
+`prize`
+
+`time` --> D, H, M, S
+
+`winners` --> [integer]W
 
 ## Permissions required
 `ADMINSTRATOR`
